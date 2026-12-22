@@ -1,0 +1,44 @@
+# PLANTILLA. Cópiala a products/<sku>.yaml y completa cada REEMPLAZAR.
+# Los archivos que empiezan con "_" se ignoran, y un producto con algún
+# REEMPLAZAR pendiente no se puede publicar.
+
+sku: REEMPLAZAR            # tu código interno, único. Ej: ABC-001
+
+# Nombre genérico, sin la variante (color, sabor, tamaño): esa va en attributes.
+# Mercado Libre arma el título final con el nombre y los atributos.
+name: REEMPLAZAR
+
+category_id: REEMPLAZAR    # búscala con: meli categories search "tu producto"
+price: 9990                # pesos, entero, sin puntos
+available_quantity: 1      # stock INICIAL. Después se cambia con: meli stock <sku> <n>
+
+# Rutas dentro del repo o URLs públicas. La primera es la principal.
+# JPG o PNG, ideal 1200x1200, mínimo 500 px, hasta 10 MB.
+pictures:
+  - images/REEMPLAZAR/1.jpg
+
+# Obligatorios de la categoría: meli categories show <category_id>
+attributes:
+  BRAND: REEMPLAZAR
+  MODEL: REEMPLAZAR
+  GTIN: "REEMPLAZAR"       # código de barras, SIEMPRE entre comillas
+  # Si el producto no tiene código de barras, borra GTIN y usa el motivo:
+  # EMPTY_GTIN_REASON: Kit   # Artesanal, Kit, No registrado u Otro
+
+# Medidas del paquete listo para despachar, en enteros.
+package:
+  height_cm: 10
+  width_cm: 20
+  length_cm: 30
+  weight_g: 500
+
+# Solo texto plano: sin HTML ni emojis.
+description: |
+  REEMPLAZAR
+
+# Campos adicionales de la API, tal cual, solo al publicar por primera vez.
+# extra:
+#   shipping: { mode: me2, local_pick_up: false, free_shipping: false }
+
+# Para una prueba con usuario de test: así "meli apply" no la publica en tu cuenta real.
+# profile: test

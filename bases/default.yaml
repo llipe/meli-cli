@@ -1,0 +1,13 @@
+# Valores comunes a todos los productos. Cada producto puede reemplazar cualquiera.
+# Si necesitas otra base, crea bases/<nombre>.yaml y pon "base: <nombre>" en el producto.
+currency_id: CLP
+buying_mode: buy_it_now
+condition: new
+
+# gold_special = Clásica, gold_pro = Premium. La comisión depende del tipo y la categoría.
+listing_type_id: gold_special
+
+# Ajusta la garantía a la que de verdad ofreces.
+warranty:
+  type: Garantía del vendedor
+  time: 3 meses

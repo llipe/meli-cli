@@ -1,0 +1,1 @@
+Lo escribe el CLI: qué publicación corresponde a cada sku, un archivo por perfil. Se versiona en Git y no lleva credenciales.

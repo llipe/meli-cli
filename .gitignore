@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+# Credenciales: viven en ~/.config/meli-cli, nunca aquí. Esto es una red de seguridad.
+.env
+.env.*
+credentials*.json
+tokens*.json
+test-users.json

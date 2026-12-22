@@ -1,0 +1,6 @@
+{
+  "permissions": {
+    "ask": ["Bash(* --confirm*)"],
+    "deny": ["Read(~/.config/meli-cli/**)", "Bash(meli auth logout*)"]
+  }
+}

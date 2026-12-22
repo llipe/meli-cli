@@ -1,0 +1,1 @@
+Fotos de los productos, en una carpeta por sku: images/<sku>/1.jpg
