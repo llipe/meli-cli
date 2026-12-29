@@ -19,12 +19,13 @@ npm link        # deja disponible el comando meli (si pide permisos, usa npx mel
 Hazlo primero: Mercado Libre la revisa en hasta 3 días hábiles y antes de eso no se puede iniciar sesión.
 
 1. Entra al DevCenter de Chile, https://developers.mercadolibre.cl/devcenter/, **con la cuenta que va a vender**. Las aplicaciones no se pueden traspasar a otra cuenta.
-2. Crea una aplicación. Describe bien qué hace: si la rechazan, no informan el motivo.
-3. **Redirect URI:** `https://localhost/callback`. No tiene que existir una página ahí. Si el formulario no acepta localhost, usa una URL https de un dominio tuyo.
-4. **PKCE:** activado.
-5. **Scopes:** lectura, escritura y `offline_access` (sin este, la sesión dura 6 horas).
-6. **Permisos funcionales:** Publicación y sincronización, Ventas y envíos, y Comunicación pre y postventa.
-7. Si el formulario pide notificaciones, este CLI no las usa.
+2. Crea una aplicación. El formulario pide propósito, cantidad de usuarios, uso previsto, una descripción de hasta 200 caracteres y un enlace que presente la aplicación (sirve este repositorio si es público). Describe bien qué hace: si la rechazan, no informan el motivo.
+3. **Redirect URI:** una URL https de un dominio tuyo, por ejemplo `https://meli.tudominio.cl/callback`. El formulario no acepta localhost. No tiene que existir una página ahí: el código de autorización se lee de la barra de direcciones. Ese código llega al servidor de esa URL, así que conviene un subdominio que no apunte a un servidor ajeno; por ejemplo, un registro `A` a `127.0.0.1`.
+4. **Flujos OAuth:** Authorization Code y Refresh Token (sin este, la sesión dura 6 horas). Client Credentials no se usa.
+5. **PKCE:** activado.
+6. **Negocios:** Mercado Libre.
+7. **Permisos:** Publicación y sincronización, y Comunicaciones pre y post ventas, con lectura y escritura. Ventas y envíos, solo lectura. El resto, sin acceso.
+8. **Notificaciones:** sin tópicos ni URL; este CLI no las usa.
 
 ## 3. Iniciar sesión
 
