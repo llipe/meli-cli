@@ -13,12 +13,15 @@ available_quantity: 3      # "por lo menos 3" de cada modelo
 pictures:
   - images/SNAP-110-COLOR/1.jpg
 
-# Revisar los obligatorios con: meli categories show MLC440259
+# Obligatorios revisados contra la cuenta real el 30-dic.
 attributes:
   BRAND: Trakan
   MODEL: Snapback 110
   COLOR: Negro
-  EMPTY_GTIN_REASON: No registrado   # no tiene código de barras
+  EMPTY_GTIN_REASON: El producto no tiene código registrado
+  HAT_AND_CAP_TYPE: Snapback
+  SIZE: REEMPLAZAR         # XS, S, M, L, XL o UN (única). Lo confirma Felipe
+  GENDER: REEMPLAZAR       # Mujer, Hombre, Niñas, Niños, Bebés, Sin género infantil o Sin género. Lo confirma Felipe
 
 # Paquete listo para despachar: 20 x 12 x 12 cm y 200 g.
 package:
