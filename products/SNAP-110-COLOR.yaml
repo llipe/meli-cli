@@ -25,12 +25,12 @@ attributes:
   SIZE: UN                 # talla única
   GENDER: Sin género
 
-# Paquete listo para despachar: 20 x 12 x 12 cm y 200 g.
+# Paquete listo para despachar, según Felipe (30-dic): 30 x 20 x 12 cm y 300 g.
 package:
   height_cm: 12
-  width_cm: 12
-  length_cm: 20
-  weight_g: 200
+  width_cm: 20
+  length_cm: 30
+  weight_g: 300
 
 # Garantía legal chilena para productos nuevos: 6 meses desde que se recibe (Ley 19.496, art. 21).
 # Mercado Libre solo ofrece "de fábrica" o "del vendedor". Esto reemplaza los 3 meses de bases/default.yaml.
