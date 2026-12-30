@@ -1,0 +1,44 @@
+# Faltan datos que solo da Felipe: cada REEMPLAZAR. Mientras quede uno, meli no lo publica.
+sku: SNAP-110-COLOR
+
+# Los dos jockeys son negros y cambian solo en el parche, por eso el parche va en el nombre.
+name: Jockey Snapback Flexfit 110 Parche Bordado Multicolor
+
+category_id: MLC440259     # Vestuario y Calzado > Accesorios de Moda > Gorros y Sombreros
+condition: REEMPLAZAR      # new o used
+price: 14990               # liquidación. Bajo 19.990 el envío gratis es opcional
+available_quantity: 3      # "por lo menos 3" de cada modelo
+
+# Foto provisoria: recorte de la foto del 29-dic. Reemplazar por las de luz natural.
+pictures:
+  - images/SNAP-110-COLOR/1.jpg
+
+# Revisar los obligatorios con: meli categories show MLC440259
+attributes:
+  BRAND: REEMPLAZAR        # la marca de la etiqueta o del parche
+  MODEL: "110"
+  COLOR: Negro
+  GTIN: "REEMPLAZAR"       # si no tiene código de barras, borra esta línea y usa la siguiente
+  # EMPTY_GTIN_REASON: No registrado   # Artesanal, Kit, No registrado u Otro
+
+# Medidas del paquete listo para despachar, en enteros.
+package:
+  height_cm: REEMPLAZAR
+  width_cm: REEMPLAZAR
+  length_cm: REEMPLAZAR
+  weight_g: REEMPLAZAR
+
+warranty:
+  type: REEMPLAZAR         # Garantía del vendedor o Garantía de fábrica
+  time: REEMPLAZAR         # por ejemplo: 30 días. Con "Sin garantía" hay que ajustar bases/default.yaml, que hoy pone 3 meses
+
+description: |
+  Jockey snapback Flexfit 110, negro, con parche bordado al frente.
+
+  - Color: negro
+  - Parche rectangular bordado con letras y figuras en rojo, azul, amarillo, verde y blanco, con borde blanco
+  - Visera curva
+  - Cierre snapback ajustable
+
+  Precio de liquidación. Quedan pocas unidades.
+  Si tienes dudas, escríbenos en las preguntas antes de comprar.
