@@ -9,7 +9,7 @@ condition: new
 price: 14990               # liquidación. Bajo 19.990 el envío gratis es opcional
 available_quantity: 3      # "por lo menos 3" de cada modelo
 
-# Foto provisoria: recorte de la foto del 29-dic. Reemplazar por las de luz natural.
+# 1.jpg es la foto de estudio que mandó Felipe el 30-dic. respaldo-29-dic.jpg no se publica.
 pictures:
   - images/SNAP-110-BN/1.jpg
 
