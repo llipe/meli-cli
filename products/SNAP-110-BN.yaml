@@ -1,11 +1,11 @@
-# Faltan datos que solo da Felipe: cada REEMPLAZAR. Mientras quede uno, meli no lo publica.
 sku: SNAP-110-BN
 
+# Marca Trakan. Flexfit no va en el nombre: Mercado Libre no permite marcas de terceros ahí.
 # Los dos jockeys son negros y cambian solo en el parche, por eso el parche va en el nombre.
-name: Jockey Snapback Flexfit 110 Parche Bordado Blanco Y Negro
+name: Jockey Snapback Trakan Parche Bordado Blanco Y Negro
 
 category_id: MLC440259     # Vestuario y Calzado > Accesorios de Moda > Gorros y Sombreros
-condition: REEMPLAZAR      # new o used
+condition: new
 price: 14990               # liquidación. Bajo 19.990 el envío gratis es opcional
 available_quantity: 3      # "por lo menos 3" de cada modelo
 
@@ -15,30 +15,34 @@ pictures:
 
 # Revisar los obligatorios con: meli categories show MLC440259
 attributes:
-  BRAND: REEMPLAZAR        # la marca de la etiqueta o del parche
-  MODEL: "110"
+  BRAND: Trakan
+  MODEL: Snapback 110
   COLOR: Negro
-  GTIN: "REEMPLAZAR"       # si no tiene código de barras, borra esta línea y usa la siguiente
-  # EMPTY_GTIN_REASON: No registrado   # Artesanal, Kit, No registrado u Otro
+  EMPTY_GTIN_REASON: No registrado   # no tiene código de barras
 
-# Medidas del paquete listo para despachar, en enteros.
+# Paquete listo para despachar: 20 x 12 x 12 cm y 200 g.
 package:
-  height_cm: REEMPLAZAR
-  width_cm: REEMPLAZAR
-  length_cm: REEMPLAZAR
-  weight_g: REEMPLAZAR
+  height_cm: 12
+  width_cm: 12
+  length_cm: 20
+  weight_g: 200
 
+# Garantía legal chilena para productos nuevos: 6 meses desde que se recibe (Ley 19.496, art. 21).
+# Mercado Libre solo ofrece "de fábrica" o "del vendedor". Esto reemplaza los 3 meses de bases/default.yaml.
 warranty:
-  type: REEMPLAZAR         # Garantía del vendedor o Garantía de fábrica
-  time: REEMPLAZAR         # por ejemplo: 30 días. Con "Sin garantía" hay que ajustar bases/default.yaml, que hoy pone 3 meses
+  type: Garantía del vendedor
+  time: 6 meses
 
 description: |
-  Jockey snapback Flexfit 110, negro, con parche bordado al frente.
+  Jockey snapback Trakan, nuevo, negro, con parche bordado al frente.
 
+  - Marca: Trakan
   - Color: negro
   - Parche rectangular bordado con letras y figuras en blanco sobre negro, con borde blanco
   - Visera curva
   - Cierre snapback ajustable
 
-  Precio de liquidación. Quedan pocas unidades.
+  La marca y el parche son Trakan. El jockey base es un Flexfit 110 y conserva sus etiquetas originales.
+
+  Garantía legal de 6 meses desde que recibes el producto.
   Si tienes dudas, escríbenos en las preguntas antes de comprar.
