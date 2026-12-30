@@ -63,14 +63,17 @@ export async function getSummaries(api: Api, ids: string[]): Promise<{ found: It
   const failed: { id: string; status: number }[] = [];
   for (let i = 0; i < ids.length; i += BULK) {
     const chunk = ids.slice(i, i + BULK);
-    const rows = await api.get<{ id: string; status_code: number; body: ItemSummary }[]>("/items/bulk", {
+    // Con el filtro attributes, la API real devuelve solo "body" en cada fila, sin "id" ni
+    // "status_code" en la raíz (visto el 2026-12-30). Se piden igual, y se tolera que falten.
+    const rows = await api.get<{ id?: string; status_code?: number; body?: Partial<ItemSummary> }[]>("/items/bulk", {
       ids: chunk.join(","),
-      attributes: SUMMARY.map((a) => `body.${a}`).join(","),
+      attributes: ["id", "status_code", ...SUMMARY.map((a) => `body.${a}`)].join(","),
     });
-    for (const r of rows) {
-      if (r.status_code === 200) found.push(r.body);
-      else failed.push({ id: r.id, status: r.status_code });
-    }
+    rows.forEach((r, n) => {
+      const status = r.status_code ?? (r.body?.id ? 200 : 0);
+      if (status === 200 && r.body?.id) found.push(r.body as ItemSummary);
+      else failed.push({ id: r.id ?? r.body?.id ?? chunk[n] ?? "?", status });
+    });
   }
   return { found, failed };
 }

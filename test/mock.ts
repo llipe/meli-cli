@@ -99,7 +99,11 @@ export class MockMeli {
     if (c.path === "/items/bulk") {
       const ids = c.query.ids!.split(",");
       if (ids.length > 20) return [400, { message: "too many ids" }];
-      return [200, ids.map((id) => (this.items.has(id) ? { id, status_code: 200, body: this.items.get(id) } : { id, status_code: 404, body: {} }))];
+      // Como la API real: con attributes, cada fila trae solo los campos pedidos, también en la raíz.
+      const wanted = c.query.attributes?.split(",");
+      const root = (row: { id: string; status_code: number; body: unknown }) =>
+        wanted ? Object.fromEntries(Object.entries(row).filter(([k]) => k === "body" || wanted.includes(k))) : row;
+      return [200, ids.map((id) => root(this.items.has(id) ? { id, status_code: 200, body: this.items.get(id) } : { id, status_code: 404, body: {} }))];
     }
     if (c.path === "/categories/MLC100") {
       return [200, { id: "MLC100", name: "Galletas", path_from_root: [{ name: "Alimentos" }, { name: "Galletas" }], children_categories: [],
