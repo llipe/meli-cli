@@ -9,9 +9,11 @@ condition: new
 price: 14990               # liquidación. Bajo 19.990 el envío gratis es opcional
 available_quantity: 3      # "por lo menos 3" de cada modelo
 
-# Foto provisoria: recorte de la foto del 29-dic. Reemplazar por las de luz natural.
+# Fotos de estudio de Felipe, confirmadas el 30-dic. La primera es la principal.
 pictures:
   - images/SNAP-110-COLOR/1.jpg
+  - images/SNAP-110-COLOR/2.jpg
+  - images/SNAP-110-COLOR/3.jpg
 
 # Obligatorios revisados contra la cuenta real el 30-dic.
 attributes:
@@ -20,8 +22,8 @@ attributes:
   COLOR: Negro
   EMPTY_GTIN_REASON: El producto no tiene código registrado
   HAT_AND_CAP_TYPE: Snapback
-  SIZE: REEMPLAZAR         # XS, S, M, L, XL o UN (única). Lo confirma Felipe
-  GENDER: REEMPLAZAR       # Mujer, Hombre, Niñas, Niños, Bebés, Sin género infantil o Sin género. Lo confirma Felipe
+  SIZE: UN                 # talla única
+  GENDER: Sin género
 
 # Paquete listo para despachar: 20 x 12 x 12 cm y 200 g.
 package:
@@ -42,7 +44,7 @@ description: |
   - Marca: Trakan
   - Color: negro
   - Parche rectangular bordado con letras y figuras en rojo, azul, amarillo, verde y blanco, con borde blanco
-  - Visera curva
+  - Visera plana
   - Cierre snapback ajustable
 
   La marca y el parche son Trakan. El jockey base es un Flexfit 110 y conserva sus etiquetas originales.
